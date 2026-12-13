@@ -16,3 +16,6 @@ public enum ChatBskyLexicon {}
 
 /// A group of lexicons within the `tools.ozone` namespace.
 public enum ToolsOzoneLexicon {}
+
+/// A group of lexicons within the `network.bsky` namespace.
+public enum NetworkBskyLexicon {}

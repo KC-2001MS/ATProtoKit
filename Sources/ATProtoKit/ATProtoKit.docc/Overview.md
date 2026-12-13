@@ -99,6 +99,7 @@ ATProtoKit is fully open source under the [MIT license](https://github.com/Maste
 - ``ChatBskyLexicon``
 - ``ComAtprotoLexicon``
 - ``ToolsOzoneLexicon``
+- ``NetworkBskyLexicon``
 - ``ATRecordProtocol``
 - ``ATRecordViewProtocol``
 - ``ATRecordTypeRegistry``
